@@ -107,7 +107,7 @@
             android:layout_height="24dp"
             android:layout_marginStart="16dp"
             android:layout_marginTop="16dp"
-            app:srcCompat="@drawable/baseline_favorite_24"
+            app:srcCompat="@drawable/baseline_favorite_border_24"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/link" />
 
@@ -116,7 +116,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginStart="4dp"
-            android:text="52"
+            android:text="10"
             android:textColor="#757575"
             android:textSize="14sp"
             app:layout_constraintBottom_toBottomOf="@id/icon_like"
@@ -185,7 +185,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginEnd="16dp"
-            android:text="7K"
+            android:text="5"
             android:textColor="#757575"
             android:textSize="14sp"
             app:layout_constraintBottom_toBottomOf="@id/icon_views"
