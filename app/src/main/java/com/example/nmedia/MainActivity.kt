@@ -1,7 +1,5 @@
 package ru.netology.nmedia
 
-import android.app.ComponentCaller
-import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.activity.enableEdgeToEdge
@@ -14,7 +12,6 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
-
 
         val iconLike = findViewById<ImageView>(R.id.icon_like)
         val countLike = findViewById<TextView>(R.id.count_like)
@@ -46,6 +43,8 @@ class MainActivity : AppCompatActivity() {
             shares++
             countShare.text = formatNumber(shares)
         }
+
+        countViews.text = formatNumber(5)
     }
 
     private fun formatNumber(count: Int): String {
@@ -55,11 +54,9 @@ class MainActivity : AppCompatActivity() {
                 val tenths = count / 100
                 "${tenths / 10}.${tenths % 10}K"
             }
-
             count < 1_000_000 -> {
                 "${count / 1_000}K"
             }
-
             else -> {
                 val tenths = count / 100_000
                 "${tenths / 10}.${tenths % 10}M"
